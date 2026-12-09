@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ecommerce-return-reason-classifier
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-render.txt && npm --prefix frontend ci && npm --prefix frontend run build
+    startCommand: python start.py
+    envVars:
+      - key: NODE_VERSION
+        value: "22.22.0"
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: ENABLE_DISTILBERT
+        value: "false"

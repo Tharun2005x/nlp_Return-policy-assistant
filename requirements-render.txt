@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn==1.7.2
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+requests
+matplotlib
+seaborn
+python-multipart
+joblib
+python-dotenv
+chromadb
+pypdf
